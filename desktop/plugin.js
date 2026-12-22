@@ -23,7 +23,7 @@ function start(t) {
   const style = document.createElement('style')
   style.textContent = `
     [data-hide-folders="hidden"] + ${LIST} { display: none !important; }
-    .hide-folders { display: flex; align-items: center; gap: 6px; width: 100%; padding: 5px 10px;
+    .hide-folders { display: flex; align-items: center; gap: 6px; width: 100%; padding-block: 5px; padding-inline: 17.13px 10px;
       font-size: 0.75rem; text-align: start; cursor: pointer; border-radius: 6px;
       color: var(--ui-text-tertiary); }
     .hide-folders:hover { background: var(--chrome-action-hover); color: var(--ui-text-secondary); }

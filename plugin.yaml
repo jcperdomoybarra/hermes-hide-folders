@@ -1,5 +1,5 @@
 name: hide-folders
-version: "1.0.0"
+version: "1.0.1"
 description: "Hermes Desktop: one button to hide or show all project folders under an agent. Display only."
 author: jcperdomoybarra
 manifest_version: 1
