@@ -7,7 +7,7 @@ Nothing is archived or deleted. The label follows the app language.
 
     hermes plugins install jcperdomoybarra/hermes-hide-folders --enable --force
 
-Then reopen the app, or run "Reload desktop plugins" from the command palette.
+Then turn on **Hide folders** in Settings → Plugins (packaged plugins start off) and reopen the app.
 
 ## If a Hermes update breaks it
 
