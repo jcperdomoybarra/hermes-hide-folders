@@ -1,4 +1,4 @@
-// One button above each agent's project folders: hide them all / show them all.
+// One button above each agent's projects: hide them all / show them all.
 // Display only: nothing is archived or deleted.
 const ID = 'hide-folders'
 const KEY = 'hermes.hideFolders'
@@ -6,15 +6,15 @@ const LIST = '[data-slot="portal-agent-projects"]'
 const ITEM = '[data-slot="portal-project-item"]'
 
 const MESSAGES = {
-  en: { show: n => `Show folders (${n})`, hide: n => `Hide folders (${n})` },
-  es: { show: n => `Mostrar carpetas (${n})`, hide: n => `Ocultar carpetas (${n})` },
-  de: { show: n => `Ordner anzeigen (${n})`, hide: n => `Ordner ausblenden (${n})` },
-  fr: { show: n => `Afficher les dossiers (${n})`, hide: n => `Masquer les dossiers (${n})` },
-  ja: { show: n => `フォルダーを表示 (${n})`, hide: n => `フォルダーを隠す (${n})` },
-  ru: { show: n => `Показать папки (${n})`, hide: n => `Скрыть папки (${n})` },
-  zh: { show: n => `显示文件夹 (${n})`, hide: n => `隐藏文件夹 (${n})` },
-  'zh-hant': { show: n => `顯示資料夾 (${n})`, hide: n => `隱藏資料夾 (${n})` },
-  ar: { show: n => `إظهار المجلدات (${n})`, hide: n => `إخفاء المجلدات (${n})` }
+  en: { show: n => `Show projects (${n})`, hide: n => `Hide projects (${n})` },
+  es: { show: n => `Mostrar proyectos (${n})`, hide: n => `Ocultar proyectos (${n})` },
+  de: { show: n => `Projekte anzeigen (${n})`, hide: n => `Projekte ausblenden (${n})` },
+  fr: { show: n => `Afficher les projets (${n})`, hide: n => `Masquer les projets (${n})` },
+  ja: { show: n => `プロジェクトを表示 (${n})`, hide: n => `プロジェクトを隠す (${n})` },
+  ru: { show: n => `Показать проекты (${n})`, hide: n => `Скрыть проекты (${n})` },
+  zh: { show: n => `显示项目 (${n})`, hide: n => `隐藏项目 (${n})` },
+  'zh-hant': { show: n => `顯示專案 (${n})`, hide: n => `隱藏專案 (${n})` },
+  ar: { show: n => `إظهار المشاريع (${n})`, hide: n => `إخفاء المشاريع (${n})` }
 }
 
 function start(t) {
@@ -77,7 +77,7 @@ function start(t) {
 
 export default {
   id: ID,
-  name: 'Hide folders',
+  name: 'Hide projects',
   register(ctx) {
     ctx.i18n.register(MESSAGES)
     const stop = start((key, count) => ctx.i18n.t(key, count))
