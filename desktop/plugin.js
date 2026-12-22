@@ -18,6 +18,8 @@ const MESSAGES = {
 }
 
 function start(t) {
+  // A hot reload must not leave the previous copy painting over this one.
+  window.__hideFoldersStop?.()
   let hidden = localStorage.getItem(KEY) !== '0'
 
   const style = document.createElement('style')
@@ -68,11 +70,11 @@ function start(t) {
   observer.observe(document.documentElement, { attributeFilter: ['lang', 'dir'] })
   paint()
 
-  return () => {
+  return (window.__hideFoldersStop = () => {
     observer.disconnect()
     style.remove()
     document.querySelectorAll('.hide-folders').forEach(button => button.remove())
-  }
+  })
 }
 
 export default {
